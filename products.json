@@ -1,0 +1,299 @@
+[
+  {
+    "id": 2,
+    "title": "Plano de Estudos em 7 Dias",
+    "slug": "plano-de-estudos-7-dias",
+    "description": "Um roteiro simples para organizar a semana, estudar com foco e revisar sem acumular materia.",
+    "category": "Estudos",
+    "price_cents": 1290,
+    "cover_url": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 3,
+    "title": "Organização Financeira para Iniciantes",
+    "slug": "organizacao-financeira-iniciantes",
+    "description": "Aprenda a mapear entradas e saídas, montar um orçamento e criar metas financeiras realistas.",
+    "category": "Financas",
+    "price_cents": 1690,
+    "cover_url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 4,
+    "title": "Conteúdo que Conecta",
+    "slug": "conteudo-que-conecta-criadores",
+    "description": "Um guia direto para planejar vídeos, criar títulos claros e transformar espectadores em comunidade.",
+    "category": "Criação de Conteúdo",
+    "price_cents": 1990,
+    "cover_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 5,
+    "title": "Finanças Pessoais sem Complicação",
+    "slug": "financas-pessoais-sem-complicacao",
+    "description": "Organize o dinheiro, entenda seu orçamento e construa hábitos financeiros conscientes.",
+    "category": "Finanças",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 6,
+    "title": "Marketing Digital do Zero",
+    "slug": "marketing-digital-do-zero",
+    "description": "Fundamentos para posicionar uma marca, atrair público e medir resultados.",
+    "category": "Marketing",
+    "price_cents": 2990,
+    "cover_url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 7,
+    "title": "Instagram Estratégico",
+    "slug": "instagram-estrategico",
+    "description": "Planeje perfil, conteúdo e rotina de publicação com intenção.",
+    "category": "Redes Sociais",
+    "price_cents": 2290,
+    "cover_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 8,
+    "title": "YouTube para Iniciantes",
+    "slug": "youtube-para-iniciantes",
+    "description": "Da ideia à publicação: roteiro, gravação, título e análise.",
+    "category": "Criadores",
+    "price_cents": 2790,
+    "cover_url": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 9,
+    "title": "Edição de Vídeo no Celular",
+    "slug": "edicao-video-no-celular",
+    "description": "Técnicas de ritmo, cortes, áudio e narrativa para vídeos mobile.",
+    "category": "Criadores",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 10,
+    "title": "Design para Não Designers",
+    "slug": "design-para-nao-designers",
+    "description": "Princípios visuais para criar peças claras e consistentes.",
+    "category": "Design",
+    "price_cents": 2690,
+    "cover_url": "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 11,
+    "title": "Empreendedorismo na Prática",
+    "slug": "empreendedorismo-na-pratica",
+    "description": "Valide ideias, conheça clientes e organize um pequeno negócio.",
+    "category": "Negócios",
+    "price_cents": 3490,
+    "cover_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 12,
+    "title": "Como Começar a Vender Online",
+    "slug": "como-comecar-vender-online",
+    "description": "Monte uma operação digital simples com oferta e atendimento.",
+    "category": "Vendas",
+    "price_cents": 2990,
+    "cover_url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 13,
+    "title": "Copywriting Essencial",
+    "slug": "copywriting-essencial",
+    "description": "Escreva textos comerciais claros, persuasivos e honestos.",
+    "category": "Marketing",
+    "price_cents": 2690,
+    "cover_url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 14,
+    "title": "Produtividade sem Burnout",
+    "slug": "produtividade-sem-burnout",
+    "description": "Organize prioridades e energia sem transformar o dia em corrida.",
+    "category": "Produtividade",
+    "price_cents": 2290,
+    "cover_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 15,
+    "title": "Organização da Rotina",
+    "slug": "organizacao-da-rotina",
+    "description": "Crie uma rotina flexível para estudos, trabalho e vida pessoal.",
+    "category": "Produtividade",
+    "price_cents": 1990,
+    "cover_url": "https://images.unsplash.com/photo-1506784983877-45594ff0f7b5?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 16,
+    "title": "Aprenda Inglês com Consistência",
+    "slug": "aprenda-ingles-consistencia",
+    "description": "Plano de prática diária com leitura, escuta, fala e revisão.",
+    "category": "Idiomas",
+    "price_cents": 2790,
+    "cover_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 17,
+    "title": "Memorização e Aprendizagem",
+    "slug": "memorizacao-e-aprendizagem",
+    "description": "Técnicas de recordação ativa, revisão espaçada e compreensão.",
+    "category": "Estudos",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 18,
+    "title": "Redação Nota Alta",
+    "slug": "redacao-nota-alta",
+    "description": "Estruture argumentos, repertório e revisão para escrever com clareza.",
+    "category": "Estudos",
+    "price_cents": 2990,
+    "cover_url": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 19,
+    "title": "Fotografia com Celular",
+    "slug": "fotografia-com-celular",
+    "description": "Composição, luz e enquadramento para fotos melhores no celular.",
+    "category": "Fotografia",
+    "price_cents": 2690,
+    "cover_url": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 20,
+    "title": "Inteligência Artificial no Dia a Dia",
+    "slug": "ia-no-dia-a-dia",
+    "description": "Use IA para pesquisar, planejar e revisar com responsabilidade.",
+    "category": "Tecnologia",
+    "price_cents": 3290,
+    "cover_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 21,
+    "title": "Excel para Iniciantes",
+    "slug": "excel-para-iniciantes",
+    "description": "Planilhas, fórmulas básicas, filtros e organização de dados.",
+    "category": "Tecnologia",
+    "price_cents": 2990,
+    "cover_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 22,
+    "title": "Programação: Primeiros Passos",
+    "slug": "programacao-primeiros-passos",
+    "description": "Lógica, variáveis, condições e projetos pequenos para começar.",
+    "category": "Tecnologia",
+    "price_cents": 3490,
+    "cover_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 23,
+    "title": "Segurança Digital para Todos",
+    "slug": "seguranca-digital-para-todos",
+    "description": "Proteja contas, dispositivos e informações com hábitos simples.",
+    "category": "Tecnologia",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 24,
+    "title": "Alimentação Equilibrada no Dia a Dia",
+    "slug": "alimentacao-equilibrada-dia-a-dia",
+    "description": "Ideias educativas para planejar refeições variadas e hábitos sustentáveis.",
+    "category": "Bem-estar",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 25,
+    "title": "Hábitos Saudáveis e Energia",
+    "slug": "habitos-saudaveis-energia",
+    "description": "Organize sono, movimento e pausas para uma rotina equilibrada.",
+    "category": "Bem-estar",
+    "price_cents": 2290,
+    "cover_url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 26,
+    "title": "Comunicação e Oratória",
+    "slug": "comunicacao-e-oratoria",
+    "description": "Fale com clareza, estruture apresentações e escute melhor.",
+    "category": "Desenvolvimento",
+    "price_cents": 2790,
+    "cover_url": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 27,
+    "title": "Inteligência Emocional na Prática",
+    "slug": "inteligencia-emocional-pratica",
+    "description": "Ferramentas de reflexão, comunicação e manejo de situações difíceis.",
+    "category": "Desenvolvimento",
+    "price_cents": 2690,
+    "cover_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 28,
+    "title": "Liderança para Pequenas Equipes",
+    "slug": "lideranca-pequenas-equipes",
+    "description": "Organize objetivos, feedback e colaboração em equipes pequenas.",
+    "category": "Negócios",
+    "price_cents": 3290,
+    "cover_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 29,
+    "title": "Atendimento ao Cliente Excelente",
+    "slug": "atendimento-cliente-excelente",
+    "description": "Melhore a experiência com escuta, clareza e solução.",
+    "category": "Vendas",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 30,
+    "title": "Branding para Pequenos Negócios",
+    "slug": "branding-pequenos-negocios",
+    "description": "Construa identidade, posicionamento e consistência para sua marca.",
+    "category": "Design",
+    "price_cents": 3290,
+    "cover_url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 31,
+    "title": "Renda Extra com Habilidades",
+    "slug": "renda-extra-com-habilidades",
+    "description": "Mapeie habilidades, valide serviços e organize uma oferta inicial.",
+    "category": "Negócios",
+    "price_cents": 2790,
+    "cover_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 32,
+    "title": "Planejamento de Metas",
+    "slug": "planejamento-de-metas",
+    "description": "Transforme objetivos em ações, prazos e revisões.",
+    "category": "Produtividade",
+    "price_cents": 1990,
+    "cover_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 33,
+    "title": "Viagem Econômica e Organizada",
+    "slug": "viagem-economica-organizada",
+    "description": "Planeje orçamento, documentos e roteiro com tranquilidade.",
+    "category": "Estilo de Vida",
+    "price_cents": 2490,
+    "cover_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 34,
+    "title": "Casa Organizada em 15 Minutos",
+    "slug": "casa-organizada-15-minutos",
+    "description": "Rotinas curtas para manter ambientes funcionais sem grandes mutirões.",
+    "category": "Estilo de Vida",
+    "price_cents": 1990,
+    "cover_url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85"
+  }
+]
